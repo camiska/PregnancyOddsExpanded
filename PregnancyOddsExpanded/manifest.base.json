@@ -1,0 +1,14 @@
+{
+  "Dependencies": [
+    { "UniqueID": "spacechase0.GenericModConfigMenu", "IsRequired": false, "MinimumVersion": "1.16.0" },
+	{ "UniqueID": "Pathoschild.ContentPatcher", "IsRequired": false, "MinimumVersion": "2.9.0" },
+    { "UniqueID": "camiska.PregnancyOdds", "IsRequired": false },
+    { "UniqueID": "aedenthorn.FreeLove", "IsRequired": false },
+    { "UniqueID": "aedenthorn.PlannedParenthood", "IsRequired": false },
+    { "UniqueID": "ApryllForever.PolyamorySweetLove", "IsRequired": false },
+    { "UniqueID": "Hana.GenderNeutralityMod", "IsRequired": false },
+    { "UniqueID": "Hana.PregnancyChoice", "IsRequired": false },
+    { "UniqueID": "MiphasGrace.SurpriseBaby1", "IsRequired": false },
+    { "UniqueID": "mushymato.HaveMoreKids", "IsRequired": false }
+  ]
+}

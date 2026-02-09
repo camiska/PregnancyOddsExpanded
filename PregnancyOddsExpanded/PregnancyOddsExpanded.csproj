@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>default</LangVersion>
+
+    <EnableHarmony>true</EnableHarmony>
+
+    <BaseManifest>manifest.base.json</BaseManifest>
+    <Dependencies_VersionBehavior>Ignore</Dependencies_VersionBehavior>
+
+
+    <Name>PregnancyOddsExpanded</Name>
+    <Authors>camiska</Authors>
+    <Description>Expanded Version of my mod PregnancyOdds with lots of options</Description>
+    <UniqueId>camiska.PregnancyOddsExpanded</UniqueId>
+    <UpdateKeys>Nexus:???</UpdateKeys>
+    <Version>0.2.0</Version>
+
+    <MinimumApiVersion_Behavior>Update</MinimumApiVersion_Behavior>
+    <MinimumGameVersion_Behavior>UpdateFull</MinimumGameVersion_Behavior>
+  </PropertyGroup>
+
+
+
+  <ItemGroup>
+    <PackageReference Include="Leclair.Stardew.ModManifestBuilder" Version="2.4.1"  />
+    <PackageReference Include="Pathoschild.Stardew.ModBuildConfig" Version="4.4.0"  />
+  </ItemGroup>
+
+
+
+
+</Project>
